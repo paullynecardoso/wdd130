@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale Conosco | Cânion Vivo Rafting</title>
+    <meta name="description"
+      content="Entre em contato com a Cânion Vivo Rafting em Alto Paraíso de Goiás para dúvidas, reservas de passeios e informações na Chapada dos Veadeiros.">
+    <meta name="author" content="Paullyne Cardoso">
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/logo.jpg" alt="Logotipo Cânion Vivo Rafting">
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contato-cabecalho">
+            <h1>Cânion Vivo Rafting</h1>
+            <p>Avenida Ary Valadão Filho, 1240 – Centro, Alto Paraíso de Goiás – GO</p>
+            <p>Telefone: (62) 3446-1890 | WhatsApp: (62) 99812-4500</p>
+            <p>E-mail: contato@canionvivorafting.com.br</p>
+        </div>
+
+        <section class="contato-principal">
+            <div class="mapa">
+                <iframe src="https://google.com" width="380" height="420" allowfullscreen=""
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  title="Localização da Cânion Vivo Rafting em Alto Paraíso de Goiás"></iframe>
+            </div>
+
+            <form class="formulario-contato">
+                <div class="campo-form">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com"
+                      required>
+                </div>
+
+                <fieldset class="grupo-radio">
+                    <legend>Finalidade da Mensagem:</legend>
+                    <label for="consulta">
+                        <input type="radio" id="consulta" name="finalidade" value="consulta"
+                          required>
+                        Consulta Geral
+                    </label>
+                    <label for="reserva">
+                        <input type="radio" id="reserva" name="finalidade" value="reserva">
+                        Pergunta sobre Reserva
+                    </label>
+                    <label for="sugestao">
+                        <input type="radio" id="sugestao" name="finalidade" value="sugestao">
+                        Sugestão para o Site
+                    </label>
+                </fieldset>
+
+                <div class="campo-form">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4"
+                      placeholder="Escreva sua mensagem aqui..." required></textarea>
+                </div>
+
+                <div class="campo-checkbox">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Por favor, inscreva-me na newsletter mensal</label>
+                </div>
+
+                <button type="submit">Entrar em Contato!</button>
+            </form>
+        </section>
+
+        <section class="equipe">
+            <h2>Estamos Aqui para Atender Você</h2>
+            <figure>
+                <img src="imagens/funcionario1.jpg" alt="Lucas Mendes - Guia Chefe de Rafting">
+                <figcaption>Lucas Mendes — Guia Chefe</figcaption>
+            </figure>
+            <figure>
+                <img src="imagens/funcionario2.jpg" alt="Mariana Alves - Coordenadora de Segurança">
+                <figcaption>Mariana Alves — Coord. de Segurança</figcaption>
+            </figure>
+            <figure>
+                <img src="imagens/funcionario3.jpg" alt="Rafael Costa - Atendimento e Reservas">
+                <figcaption>Rafael Costa — Reservas e Roteiros</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cânion Vivo Rafting | Paullyne Cardoso</p>
+        <nav class="redes-sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.jpg" alt="Ícone do Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.jpg" alt="Ícone do LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.jpg" alt="Ícone do Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

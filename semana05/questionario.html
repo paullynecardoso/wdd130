@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário de HTML e CSS | WDD 130</title>
+    <meta name="description"
+      content="Questionário prático online sobre fundamentos de HTML e CSS da Semana 05.">
+    <meta name="author" content="Paullyne Cardoso">
+    <link rel="stylesheet" href="estilos/questionario.css">
+</head>
+
+<body>
+    <header>
+        <h1>Questionário Básico de HTML e CSS</h1>
+    </header>
+
+    <main>
+        <form>
+            <div class="form-item">
+                <label for="q1"><span class="numero">1.</span> O que significa a sigla CSS?</label>
+                <input type="text" id="q1" name="q1" required>
+            </div>
+
+            <div class="form-item">
+                <label for="q2"><span class="numero">2.</span> Como são escolhidos os atributos id e
+                    class em CSS?</label>
+                <textarea id="q2" name="q2" rows="4" required></textarea>
+            </div>
+
+            <div class="form-item">
+                <label for="q3"><span class="numero">3.</span> Qual dos seguintes é um comentário
+                    CSS válido?</label>
+                <select id="q3" name="q3" required>
+                    <option value="" selected disabled>Escolha uma...</option>
+                    <option value="comentario-css">/* Comentário */</option>
+                    <option value="comentario-html">&lt;!-- Comentário --&gt;</option>
+                    <option value="comentario-js">// Comentário</option>
+                </select>
+            </div>
+
+            <div class="form-item">
+                <label for="q4"><span class="numero">4.</span> Qual é a margem inferior (bottom
+                    margin) dada a esta declaração: margin: 10px 5px 15px;?</label>
+                <input type="number" id="q4" name="q4" required>
+            </div>
+
+            <button type="submit">Enviar Questionário</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | Questionário de HTML e CSS | Paullyne Cardoso</p>
+    </footer>
+</body>
+
+</html>

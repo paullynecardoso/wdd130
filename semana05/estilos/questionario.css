@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+header,
+main,
+footer {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 28px 16px 16px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #0d3435;
+    font-weight: 700;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    display: grid;
+    gap: 20px;
+}
+
+.form-item {
+    display: grid;
+    gap: 8px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #111827;
+}
+
+.numero {
+    color: #b85d30;
+    font-weight: 700;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #1f2937;
+    background-color: #ffffff;
+    border: 1px solid #9ca3af;
+    border-radius: 4px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #0d3435;
+    box-shadow: 0 0 0 3px #0d343526;
+}
+
+button[type="submit"] {
+    background-color: #0d3435;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #b85d30;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 0.85rem;
+    color: #4b5563;
+}
