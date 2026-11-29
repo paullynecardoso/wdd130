@@ -34,6 +34,7 @@ header {
     align-items: center;
     padding: 12px 32px;
     background-color: var(--primary-color);
+    color: var(--accent1-color);
     border-bottom: 3px solid var(--secondary-color);
 }
 
